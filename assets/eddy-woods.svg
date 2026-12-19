@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="520" viewBox="0 0 1280 520" role="img" aria-labelledby="title desc">
+  <title id="title">Eddy Woods</title>
+  <desc id="desc">An obsidian and champagne gold wordmark with a sharp sculptural accent. Quiet confidence. Sharp execution.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#191918"/><stop offset=".55" stop-color="#090a0b"/><stop offset="1" stop-color="#111315"/></linearGradient>
+    <linearGradient id="gold" x2="1" y2=".8"><stop stop-color="#f0dfb6"/><stop offset=".45" stop-color="#b89a61"/><stop offset="1" stop-color="#544329"/></linearGradient>
+    <linearGradient id="edge" x2="1" y2="0"><stop stop-color="#ffffff" stop-opacity="0"/><stop offset=".5" stop-color="#f2dfb4"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ae8a49" stop-opacity=".14"/><stop offset="1" stop-color="#ae8a49" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1280" height="520" rx="8" fill="url(#bg)"/>
+  <ellipse cx="1000" cy="250" rx="360" ry="350" fill="url(#glow)"/>
+  <rect x="24" y="24" width="1232" height="472" rx="2" fill="none" stroke="#b89a61" stroke-opacity=".23"/>
+  <path d="M64 102V64h38 M1178 456h38v-38" fill="none" stroke="#c6ab77" stroke-width="2"/>
+  <text x="80" y="105" fill="#c6ab77" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="5">INDEPENDENT BY DESIGN</text>
+  <text x="76" y="228" fill="#f3efe6" font-family="Georgia, 'Times New Roman', serif" font-size="82" letter-spacing="3">EDDY WOODS</text>
+  <path d="M80 263H720" stroke="url(#edge)"/>
+  <text x="80" y="313" fill="#d6c09a" font-family="Arial, Helvetica, sans-serif" font-size="25" letter-spacing=".5">Quiet confidence. Sharp execution.</text>
+  <text x="80" y="409" fill="#aaa9a4" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="3">AI SYSTEMS / AUTOMATION / CREATIVE ENGINEERING</text>
+  <path d="M1060 65L889 351l83-36-52 141 199-307-96 44z" fill="url(#gold)"/>
+  <path d="M1060 65L889 351l83-36M920 456l199-307" fill="none" stroke="#f7e6c0" stroke-opacity=".65"/>
+  <path d="M1128 80L949 440" stroke="#c6ab77" stroke-opacity=".15"/>
+  <circle cx="80" cy="454" r="3" fill="#9c3e32"/>
+  <text x="95" y="458" fill="#777873" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="3">PRECISION OVER NOISE</text>
+</svg>
